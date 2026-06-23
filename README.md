@@ -39,10 +39,10 @@ Cyber attacks are a major threat to networks. This project trains a model to aut
 ## Files
 
 ```
-UNSW_NB15_Final_Submission.ipynb   - Main notebook (all code)
-UNSW_NB15_training-set.csv         - Training data
-UNSW_NB15_testing-set.csv          - Testing data
-README.md                          - This file
+Detection System for DoS and BackDoor Attacks - Main notebook (all code)
+UNSW_NB15_training-set.csv                    - Training data
+UNSW_NB15_testing-set.csv                     - Testing data
+README.md                                     - This file
 ```
 
 ## How to Run
